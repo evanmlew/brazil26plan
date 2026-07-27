@@ -1,0 +1,18 @@
+{
+  "legs": [
+    {"id":"sao-paulo","number":"01","name":"São Paulo","dates":"Jul 10–11","coordinates":[-46.6333,-23.5505],"image":"assets/sao-paulo-bridge.jpg","description":"Land, reset, and eat our way through the enormous, restless city.","link":"sao-paulo-walk.html"},
+    {"id":"amazon","number":"02","name":"Rio Cristalino","dates":"Jul 12–15","coordinates":[-55.918,-9.591],"image":"assets/amazon-reflection.jpg","description":"Clear water, canopy trails, and three days without a cell signal.","link":"#"},
+    {"id":"pantanal","number":"03","name":"Caiman Pantanal","dates":"Jul 16–19","coordinates":[-56.633,-19.033],"image":"assets/wildlife-jabiru.jpg","description":"Open wetland, cold dawns, and the long patient search for a jaguar.","link":"#"},
+    {"id":"rio","number":"04","name":"Rio de Janeiro","dates":"Jul 20–22","coordinates":[-43.1729,-22.9068],"image":"assets/rio-sugarloaf-bay.jpg","description":"Sugarloaf, tiled stairways, beach light, and a soft landing home.","link":"#"}
+  ],
+  "wildlife": [
+    ["Jaguar","Mammal","Pantanal","assets/wildlife-jaguar.jpg"],
+    ["Hyacinth macaw","Bird","Pantanal","assets/wildlife-hyacinth-macaw.jpg"],
+    ["Giant river otter","Mammal","Amazon","assets/wildlife-giant-otter.jpg"],
+    ["Yacare caiman","Reptile","Pantanal","assets/wildlife-yacare-caiman.jpg"],
+    ["Jabiru","Bird","Pantanal","assets/wildlife-jabiru.jpg"],
+    ["Capybara","Mammal","Pantanal","assets/wildlife-capybara.jpg"],
+    ["Toco toucan","Bird","Amazon","assets/wildlife-toco-toucan.jpg"],
+    ["Red-and-green macaw","Bird","Amazon","assets/wildlife-red-green-macaw.jpg"]
+  ]
+}
